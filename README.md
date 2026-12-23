@@ -5,10 +5,11 @@ simple PostScript interpreter in AWK!
 
 # QuickStart!
 
+```
 git clone git@github.com:darklife/psawk.git
 cd psawk
 ./ps.awk test.ps
-
+```
 # How it works?
 
 The general concept is around a stack (STK) and stack pointer (SP), but the special feature of PostScript is the concept of dictionary (DICT), which is specially interesting in AWK:
